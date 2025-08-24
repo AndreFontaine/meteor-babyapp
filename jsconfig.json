@@ -1,0 +1,66 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "allowJs": true,
+    "jsx": "react",
+    "baseUrl": ".",
+    "paths": {
+      "/*": [
+        "./*"
+      ],
+      "meteor/mongo": [
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/local_collection_driver.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/collection/collection.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/asynchronous_cursor.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/doc_fetcher.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/mongo_common.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/mongo_connection.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/mongo_driver.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/mongo_utils.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/oplog_observe_driver.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/collection/collection_utils.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/collection/methods_async.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/collection/methods_index.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/collection/methods_replication.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/mongo/2.1.3/web.browser/collection/methods_sync.js"
+      ],
+      "meteor/reactive-var": [
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/reactive-var/1.0.13/web.browser/reactive-var.js"
+      ],
+      "meteor/es5-shim": [
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/es5-shim/4.8.1/web.browser/client.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/es5-shim/4.8.1/web.browser/console.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/es5-shim/4.8.1/web.browser/cordova.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/es5-shim/4.8.1/web.browser/export_globals.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/es5-shim/4.8.1/web.browser/import_globals.js"
+      ],
+      "meteor/ecmascript": [
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/ecmascript/0.16.12/web.browser/ecmascript.js"
+      ],
+      "meteor/shell-server": [
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/shell-server/0.6.1/web.browser/main.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/shell-server/0.6.1/web.browser/shell-server.js"
+      ],
+      "meteor/hot-module-replacement": [
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/hot-module-replacement/0.5.4/web.browser/hot-api.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/hot-module-replacement/0.5.4/web.browser/client.js",
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/hot-module-replacement/0.5.4/web.browser/server.js"
+      ],
+      "meteor/react-meteor-data": [
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/react-meteor-data/4.0.0/web.browser/suspense/index.js"
+      ],
+      "meteor/dev-error-overlay": [
+        "/home/cgonzalez-barbosa@niji.fr/.meteor/packages/dev-error-overlay/0.1.3/web.browser/client.js"
+      ]
+    }
+  },
+  "typeAcquisition": {
+    "include": [
+      "meteor"
+    ]
+  },
+  "exclude": [
+    "node_modules",
+    ".meteor"
+  ]
+}
